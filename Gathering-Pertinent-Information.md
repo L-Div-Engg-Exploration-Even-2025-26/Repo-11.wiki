@@ -14,8 +14,7 @@ Convenience 👍 – Helpful for busy people and elderly persons.
 
 ## The Basic Components of Robot
 
-|Sl.No|Electronics Components Used| Mechanical Components Used| Mechanism / Working Principle Identified| Links|
-|-----|---------------------------|---------------------------|-----------------------------------------|------|
+
 <img width="448" height="587" alt="Screenshot 2026-03-14 203308" src="https://github.com/user-attachments/assets/ca994f32-38c7-45de-a3a1-336ec9634ce1" />
 
  
