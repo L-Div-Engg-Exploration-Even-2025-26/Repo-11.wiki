@@ -7,7 +7,21 @@
 
 ## Question and Answers
 
-<img width="1141" height="293" alt="Screenshot 2026-03-14 221054" src="https://github.com/user-attachments/assets/ad3a7193-1c93-415b-b021-00668d3307cc" />
+## Floor Cleaning Bot – Objective, Function and Constraints
+
+| No. | Questions | Answers | Objective | Function | Constraint |
+|----|-----------|---------|-----------|----------|-----------|
+| 1 | What is the main objective of the floor cleaning bot? | The main objective is to reduce manual cleaning effort by providing automatic floor cleaning. | Yes |  |  |
+| 2 | How does the robot clean the floor? | It performs dry vacuum cleaning and wet mopping. |  | Yes |  |
+| 3 | What is the cost limitation of the robot? | The total cost should not exceed ₹5000. |  |  | Yes |
+| 4 | What is the battery limitation? | The robot should operate for 60–90 minutes on a single charge. |  |  | Yes |
+| 5 | What size and weight limits must be followed? | The height must be less than 12 cm and weight less than 3 kg. |  |  | Yes |
+| 6 | Why is affordability an objective? | To make the robot suitable and accessible for household use. | Yes |  |  |
+| 7 | What cleaning performance do we aim to achieve? | The robot should clean approximately 200–300 sq.ft per hour with at least 85% efficiency. | Yes |  |  |
+| 8 | What power limitation is specified? | It must operate on a 12V DC battery with power consumption below 50W. |  |  | Yes |
+| 9 | How does the robot avoid obstacles? | It uses sensors to detect obstacles within 20–30 cm and changes direction automatically. |  | Yes |  |
+| 10 | How does the robot move? | It moves in multiple directions using motor-driven wheels. |  | Yes |  |
+| 11 | How does the robot manage low battery? | It indicates low battery and stops automatically to prevent damage. |  | Yes |  |
 
 #  Identifying client's objectives
 
