@@ -1,8 +1,19 @@
 # Need Statement
+
+The system will use simple sensors, motors, a microcontroller, and a cleaning mechanism to navigate and clean efficiently in homes, classrooms, or offices.
+
+The proposed bot will be **low-cost, compact, and easy to build** using readily available components, making it suitable for student-level fabrication. The project helps students learn concepts of robotics, automation, mechanical design, and control systems through hands-on development.
+
+The final outcome will be a **functional prototype** that demonstrates autonomous floor cleaning and basic obstacle avoidance.
+
+
+
 ## Floor Cleaning Bot
 
-# Problem Definition: 1
-*  Design and develop a semi-automatic Robot Cleaning Bot for efficient indoor floor cleaning with minimum human effort. The robot should perform both dry vacuum cleaning and wet mopping, clean approximately 200–300 sq.ft per hour, and operate for 60–90 minutes on a single charge. It must include obstacle detection within 20–30 cm range, operate on a 12V DC battery with power consumption below 50W, and be compact (<12 cm height), lightweight (<3 kg), and affordable with a total cost not exceeding ₹5000.
+Design and develop a **Floor Cleaning Bot** that can automatically clean indoor surfaces with minimal human effort. The robot is capable of moving across the floor, detecting obstacles, and performing basic cleaning functions such as sweeping and mopping.
+
+
+
 
 
 ## Question and Answers
@@ -32,9 +43,8 @@
 |3|High cleaning efficiency|
 
 ## Problem Definition:1.1                              
-* Reduce manual effort in cleaning floors by       
- developing an automatic floor cleaning robot. 
 
+* Design and develop an automatic floor cleaning robot to reduce manual effort in cleaning floors while providing high cleaning efficiency and maintaining affordability for home users.
 # Identifying Constraints
  
 |Sl.No|Constrains|
@@ -45,8 +55,9 @@
 |4|12V battery, Power < 50W|
 
 ## Problem Definition:1.2                             
-*  The robot must operate within certain limits     
- related to cost, size, power, and battery. 
+
+
+Design and develop an automatic floor cleaning robot that reduces manual effort in cleaning indoor floors while providing high cleaning efficiency. The system should be affordable for home users and designed using low-cost components so that the total cost does not exceed ₹5000. The robot must operate using a 12V battery with total power consumption below 50W and should be capable of running for about 60–90 minutes on a single charge. Additionally, the design should be compact and lightweight with a height less than 12 cm and total weight below 3 kg so that it can move easily across indoor floor surfaces and be convenient for household use.
 
 # Establishing the Functions
 
@@ -58,8 +69,7 @@
 |4|Battery monitoring and auto stop|
 
 ## Problem Definition:1.3
-* The robot should perform different operations    
- required to clean the floor automatically.    
+*  Design and develop a semi-automatic Robot Cleaning Bot for efficient indoor floor cleaning with minimum human effort. The robot should perform both dry vacuum cleaning and wet mopping, clean approximately 200–300 sq.ft per hour, and operate for 60–90 minutes on a single charge. It must include obstacle detection within 20–30 cm range, operate on a 12V DC battery with power consumption below 50W, and be compact (<12 cm height), lightweight (<3 kg), and affordable with a total cost not exceeding ₹5000. 
 
 
 
